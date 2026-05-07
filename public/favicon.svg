@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="circle">
+      <circle cx="50" cy="50" r="50"/>
+    </clipPath>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0b0d11"/>
+      <stop offset="100%" style="stop-color:#111318"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4aa"/>
+      <stop offset="100%" style="stop-color:#7c6af7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Circular background -->
+  <circle cx="50" cy="50" r="50" fill="url(#bg)"/>
+
+  <!-- Subtle border ring -->
+  <circle cx="50" cy="50" r="48" fill="none" stroke="url(#accent)" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Letter "J" centered -->
+  <text
+    x="50"
+    y="67"
+    font-family="'Space Grotesk', 'Arial', sans-serif"
+    font-size="52"
+    font-weight="800"
+    fill="url(#accent)"
+    text-anchor="middle"
+    clip-path="url(#circle)"
+  >J</text>
+</svg>
